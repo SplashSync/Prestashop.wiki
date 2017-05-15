@@ -2,7 +2,7 @@
 
 Welcome to the Prestahop Module's Documentation!
 
-This module implement Splash Sync connector for Prestahop E-Commerce Platform. It provide access to multiples Objects for automated synchonisation though Splash Sync dedicated protocol.
+This module implement Splash Sync connector for Prestahop E-Commerce Platform. It provide access to multiples Objects for automated synchronization though Splash Sync dedicated protocol.
 
 ## Summary 
 

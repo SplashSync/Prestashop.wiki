@@ -2,25 +2,25 @@
 ## Installation
 
 # Easy Installation
-Prestashop offer possibility to install modules directly from PrestaShop Addons or Administartion Interface. 
+Prestashop offer possibility to install modules directly from PrestaShop Addons or Administration Interface. 
 
-You can use it 
+For sure, you can use it to install our module. If it didn't work, please use the manual installation.
 
 # Manual Installation
 
 * Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/modules/)
-* Copy module contents on Dolibarr htdocs folder (htdocs/splash) 
+* Copy module contents on PrestaShop module's folder (modules/splashsync)
 * Enable & Configure the module
 
 ## Requirements
 
 * PHP 5.6+ | PHP 7.0+
-* Dolibarr 3.7+
+* PrestaShop 1.6+
 * An active Splash Sync User Account
 
 ## Documentation
 
-For the configuration guide and reference, see: [Dolibarr Module Wiki](https://github.com/SplashSync/Dolibarr/wiki)
+For the configuration guide and reference, see: [Prestashop Module Wiki](https://github.com/Prestashop/Dolibarr/wiki)
 
 ## Contributing
 
