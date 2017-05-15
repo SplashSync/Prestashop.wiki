@@ -1,12 +1,12 @@
 
 ## Installation
 
-# Easy Installation
+### Easy Installation
 Prestashop offer possibility to install modules directly from PrestaShop Addons or Administration Interface. 
 
 For sure, you can use it to install our module. If it didn't work, please use the manual installation.
 
-# Manual Installation
+### Manual Installation
 
 * Download latest stable version here : [Splash Modules](http://www.splashsync.com/en/modules/)
 * Copy module contents on PrestaShop module's folder (modules/splashsync)
