@@ -1,7 +1,7 @@
 
 ## Configuration
 
-### Enable the Modude 
+### Enable the Module 
 Configuration of you module is available in administration interface Modules & Services >> Splash 
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Prestashop/img/screenshot_1.png)
